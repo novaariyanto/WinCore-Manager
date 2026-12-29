@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main-capability",
+  "description": "Least-privilege capability for the main window. Only typed WinCore commands, core events/window APIs and the save/open dialogs are allowed. No shell, no fs, no http.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-set-focus",
+    "dialog:allow-save",
+    "dialog:allow-open"
+  ]
+}

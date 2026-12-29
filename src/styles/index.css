@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens: navy / slate / blue / cyan / green. Red = critical, amber = warning. */
+@theme {
+  --color-bg: var(--wc-bg);
+  --color-surface: var(--wc-surface);
+  --color-surface-2: var(--wc-surface-2);
+  --color-border: var(--wc-border);
+  --color-fg: var(--wc-fg);
+  --color-muted: var(--wc-muted);
+  --color-primary: var(--wc-primary);
+  --color-primary-fg: #ffffff;
+  --color-accent: var(--wc-accent);
+  --color-success: var(--wc-success);
+  --color-warning: var(--wc-warning);
+  --color-danger: var(--wc-danger);
+  --color-sidebar: var(--wc-sidebar);
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+}
+
+:root {
+  --wc-bg: #f3f6fa;
+  --wc-surface: #ffffff;
+  --wc-surface-2: #eef2f7;
+  --wc-border: #dbe2ec;
+  --wc-fg: #0f1b2d;
+  --wc-muted: #5b6b82;
+  --wc-primary: #2563eb;
+  --wc-accent: #0891b2;
+  --wc-success: #16a34a;
+  --wc-warning: #d97706;
+  --wc-danger: #dc2626;
+  --wc-sidebar: #0b1526;
+  --row-h: 36px;
+  --pad: 1rem;
+}
+
+.dark {
+  --wc-bg: #0a1220;
+  --wc-surface: #111c2e;
+  --wc-surface-2: #17243a;
+  --wc-border: #22324b;
+  --wc-fg: #e6edf7;
+  --wc-muted: #8fa0b8;
+  --wc-primary: #3b82f6;
+  --wc-accent: #22d3ee;
+  --wc-success: #22c55e;
+  --wc-warning: #f59e0b;
+  --wc-danger: #ef4444;
+  --wc-sidebar: #070e1a;
+}
+
+.compact {
+  --row-h: 28px;
+  --pad: 0.65rem;
+  font-size: 13px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--wc-bg);
+  color: var(--wc-fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  overflow: hidden;
+}
+
+input,
+textarea,
+.selectable {
+  user-select: text;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--wc-primary);
+  outline-offset: 1px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--wc-muted) 35%, transparent);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes wc-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-wc-spin {
+  animation: wc-spin 0.9s linear infinite;
+}

@@ -1,0 +1,912 @@
+{
+ "format": "wincore-kb/1",
+ "version": 1,
+ "entries": [
+  {
+   "exeName": "onedrive.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Microsoft OneDrive file sync client",
+   "publisher": "Microsoft",
+   "recommendation": "Can be closed when sync is not needed; files stay on disk"
+  },
+  {
+   "exeName": "filecoauth.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "OneDrive / Office co-authoring helper",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "teams.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Teams (classic)",
+   "publisher": "Microsoft",
+   "recommendation": "Close when not in meetings"
+  },
+  {
+   "exeName": "ms-teams.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Teams",
+   "publisher": "Microsoft",
+   "recommendation": "Close when not in meetings"
+  },
+  {
+   "exeName": "msedgewebview2.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Microsoft Edge WebView2 runtime host (used by other apps)",
+   "publisher": "Microsoft",
+   "recommendation": "Closes automatically with its host application"
+  },
+  {
+   "exeName": "msedge.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Edge browser",
+   "publisher": "Microsoft",
+   "recommendation": "Background Edge processes can be disabled in Edge settings (Startup boost)"
+  },
+  {
+   "exeName": "chrome.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Google Chrome browser",
+   "publisher": "Google"
+  },
+  {
+   "exeName": "firefox.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Mozilla Firefox browser",
+   "publisher": "Mozilla"
+  },
+  {
+   "exeName": "brave.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Brave browser",
+   "publisher": "Brave"
+  },
+  {
+   "exeName": "opera.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Opera browser",
+   "publisher": "Opera"
+  },
+  {
+   "exeName": "spotify.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Spotify music client",
+   "publisher": "Spotify"
+  },
+  {
+   "exeName": "discord.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Discord chat client",
+   "publisher": "Discord"
+  },
+  {
+   "exeName": "slack.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Slack client",
+   "publisher": "Slack"
+  },
+  {
+   "exeName": "zoom.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Zoom meetings",
+   "publisher": "Zoom"
+  },
+  {
+   "exeName": "telegram.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Telegram Desktop",
+   "publisher": "Telegram"
+  },
+  {
+   "exeName": "whatsapp.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "WhatsApp Desktop"
+  },
+  {
+   "exeName": "steam.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Steam client",
+   "publisher": "Valve"
+  },
+  {
+   "exeName": "steamwebhelper.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Steam embedded browser helper",
+   "publisher": "Valve"
+  },
+  {
+   "exeName": "epicgameslauncher.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Epic Games Launcher",
+   "publisher": "Epic Games"
+  },
+  {
+   "exeName": "battle.net.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Battle.net launcher",
+   "publisher": "Blizzard"
+  },
+  {
+   "exeName": "eadesktop.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "EA app",
+   "publisher": "Electronic Arts"
+  },
+  {
+   "exeName": "upc.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Ubisoft Connect",
+   "publisher": "Ubisoft"
+  },
+  {
+   "exeName": "dropbox.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Dropbox sync client",
+   "publisher": "Dropbox"
+  },
+  {
+   "exeName": "googledrivefs.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Google Drive for desktop",
+   "publisher": "Google"
+  },
+  {
+   "exeName": "icloudservices.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "iCloud services",
+   "publisher": "Apple"
+  },
+  {
+   "exeName": "itunes.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "iTunes",
+   "publisher": "Apple"
+  },
+  {
+   "exeName": "phoneexperiencehost.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Phone Link",
+   "publisher": "Microsoft",
+   "recommendation": "Can be closed if Phone Link is not used"
+  },
+  {
+   "exeName": "yourphone.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Your Phone / Phone Link",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "gamebar.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Xbox Game Bar",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "gamebarftserver.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Xbox Game Bar helper",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "widgets.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Windows Widgets board",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "widgetservice.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Windows Widgets service",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "cortana.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Cortana",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "skypeapp.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Skype",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "lghub.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Logitech G HUB",
+   "publisher": "Logitech",
+   "recommendation": "Closing may reset device lighting/macros until reopened"
+  },
+  {
+   "exeName": "lghub_agent.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Logitech G HUB agent",
+   "publisher": "Logitech"
+  },
+  {
+   "exeName": "icue.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Corsair iCUE",
+   "publisher": "Corsair",
+   "recommendation": "Closing may reset device lighting until reopened"
+  },
+  {
+   "exeName": "razer synapse service.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Razer Synapse",
+   "publisher": "Razer"
+  },
+  {
+   "exeName": "armourycrate.service.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "ASUS Armoury Crate service",
+   "publisher": "ASUS"
+  },
+  {
+   "exeName": "adobearm.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Adobe Acrobat update service",
+   "publisher": "Adobe"
+  },
+  {
+   "exeName": "adobe desktop service.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Adobe Creative Cloud background service",
+   "publisher": "Adobe"
+  },
+  {
+   "exeName": "creative cloud.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Adobe Creative Cloud",
+   "publisher": "Adobe"
+  },
+  {
+   "exeName": "ccxprocess.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Adobe Creative Cloud experience",
+   "publisher": "Adobe"
+  },
+  {
+   "exeName": "acrotray.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Adobe Acrobat tray",
+   "publisher": "Adobe"
+  },
+  {
+   "exeName": "googleupdate.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Google Update",
+   "publisher": "Google",
+   "recommendation": "Updates run on their own schedule"
+  },
+  {
+   "exeName": "googleupdater.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Google Updater",
+   "publisher": "Google"
+  },
+  {
+   "exeName": "microsoftedgeupdate.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Microsoft Edge Update",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "jusched.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Java Update Scheduler",
+   "publisher": "Oracle"
+  },
+  {
+   "exeName": "jucheck.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Java Update Checker",
+   "publisher": "Oracle"
+  },
+  {
+   "exeName": "officeclicktorun.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "Microsoft Office Click-to-Run service",
+   "publisher": "Microsoft",
+   "recommendation": "Needed for Office to run and update"
+  },
+  {
+   "exeName": "sdxhelper.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Microsoft Office SDX helper",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "onedrivestandaloneupdater.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "OneDrive updater",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "update.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Squirrel application updater"
+  },
+  {
+   "exeName": "code.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Visual Studio Code",
+   "publisher": "Microsoft",
+   "recommendation": "Development tool: kept running in Developer Mode"
+  },
+  {
+   "exeName": "cursor.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Cursor editor",
+   "recommendation": "Development tool: kept running in Developer Mode"
+  },
+  {
+   "exeName": "devenv.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Visual Studio",
+   "publisher": "Microsoft",
+   "recommendation": "Development tool: kept running in Developer Mode"
+  },
+  {
+   "exeName": "msbuild.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "MSBuild (build in progress)",
+   "publisher": "Microsoft",
+   "recommendation": "Do not stop a running build"
+  },
+  {
+   "exeName": "servicehub.host.dotnet.x64.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Visual Studio ServiceHub",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "git.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Git",
+   "recommendation": "Do not interrupt a running Git operation"
+  },
+  {
+   "exeName": "mysqld.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "MySQL server",
+   "recommendation": "Database server: stopping may interrupt applications"
+  },
+  {
+   "exeName": "mariadbd.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "MariaDB server",
+   "recommendation": "Database server: stopping may interrupt applications"
+  },
+  {
+   "exeName": "postgres.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "PostgreSQL server",
+   "recommendation": "Database server"
+  },
+  {
+   "exeName": "mongod.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "MongoDB server",
+   "recommendation": "Database server"
+  },
+  {
+   "exeName": "redis-server.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "Redis server",
+   "recommendation": "Database server"
+  },
+  {
+   "exeName": "php.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "PHP interpreter"
+  },
+  {
+   "exeName": "php-cgi.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "PHP FastCGI",
+   "recommendation": "Development web server component"
+  },
+  {
+   "exeName": "nginx.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "Nginx web server",
+   "recommendation": "Development web server"
+  },
+  {
+   "exeName": "httpd.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "Apache HTTP Server",
+   "recommendation": "Development web server"
+  },
+  {
+   "exeName": "node.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Node.js runtime",
+   "recommendation": "May be a running dev server or build"
+  },
+  {
+   "exeName": "docker desktop.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Docker Desktop",
+   "publisher": "Docker",
+   "recommendation": "Containers stop if Docker is closed"
+  },
+  {
+   "exeName": "com.docker.backend.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Docker Desktop backend",
+   "publisher": "Docker"
+  },
+  {
+   "exeName": "com.docker.build.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Docker build backend",
+   "publisher": "Docker"
+  },
+  {
+   "exeName": "wsl.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Windows Subsystem for Linux",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "wslhost.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "WSL host",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "wslservice.exe",
+   "category": "service",
+   "safetyClass": "essential",
+   "description": "WSL service",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "studio64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Android Studio",
+   "publisher": "Google"
+  },
+  {
+   "exeName": "qemu-system-x86_64.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Android Emulator"
+  },
+  {
+   "exeName": "dart.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Dart / Flutter tooling"
+  },
+  {
+   "exeName": "flutter.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Flutter CLI"
+  },
+  {
+   "exeName": "java.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Java runtime (may be Gradle / IDE)"
+  },
+  {
+   "exeName": "cargo.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Rust Cargo (build in progress)"
+  },
+  {
+   "exeName": "rustc.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Rust compiler (build in progress)"
+  },
+  {
+   "exeName": "rust-analyzer.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "rust-analyzer language server"
+  },
+  {
+   "exeName": "windowsterminal.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Windows Terminal",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "openconsole.exe",
+   "category": "background",
+   "safetyClass": "essential",
+   "description": "Windows Terminal console host",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "pwsh.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "PowerShell 7",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "powershell.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Windows PowerShell",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "cmd.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Command Prompt",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "heidisql.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "HeidiSQL database client"
+  },
+  {
+   "exeName": "dbeaver.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "DBeaver database client"
+  },
+  {
+   "exeName": "tableplus.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "TablePlus database client"
+  },
+  {
+   "exeName": "navicat.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Navicat database client"
+  },
+  {
+   "exeName": "ssms.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "SQL Server Management Studio",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "idea64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "IntelliJ IDEA",
+   "publisher": "JetBrains"
+  },
+  {
+   "exeName": "phpstorm64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "PhpStorm",
+   "publisher": "JetBrains"
+  },
+  {
+   "exeName": "rider64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Rider",
+   "publisher": "JetBrains"
+  },
+  {
+   "exeName": "webstorm64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "WebStorm",
+   "publisher": "JetBrains"
+  },
+  {
+   "exeName": "pycharm64.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "PyCharm",
+   "publisher": "JetBrains"
+  },
+  {
+   "exeName": "searchprotocolhost.exe",
+   "category": "system",
+   "safetyClass": "essential",
+   "description": "Windows Search indexer helper",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "searchfilterhost.exe",
+   "category": "system",
+   "safetyClass": "essential",
+   "description": "Windows Search filter host",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "compattelrunner.exe",
+   "category": "system",
+   "safetyClass": "optional",
+   "description": "Windows compatibility telemetry runner",
+   "publisher": "Microsoft",
+   "recommendation": "Runs as a scheduled maintenance task; may be closed"
+  },
+  {
+   "exeName": "mousocoreworker.exe",
+   "category": "system",
+   "safetyClass": "essential",
+   "description": "Windows Update orchestrator worker",
+   "publisher": "Microsoft",
+   "recommendation": "Windows Update: do not stop"
+  },
+  {
+   "exeName": "tiworker.exe",
+   "category": "system",
+   "safetyClass": "essential",
+   "description": "Windows Modules Installer worker",
+   "publisher": "Microsoft",
+   "recommendation": "Installing updates: do not stop"
+  },
+  {
+   "exeName": "msiexec.exe",
+   "category": "system",
+   "safetyClass": "essential",
+   "description": "Windows Installer",
+   "publisher": "Microsoft",
+   "recommendation": "An installation may be in progress"
+  },
+  {
+   "exeName": "setup.exe",
+   "category": "user",
+   "safetyClass": "essential",
+   "description": "Installer",
+   "recommendation": "An installation may be in progress"
+  },
+  {
+   "exeName": "nvidia share.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "NVIDIA overlay (GeForce Experience)",
+   "publisher": "NVIDIA"
+  },
+  {
+   "exeName": "nvidia overlay.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "NVIDIA overlay",
+   "publisher": "NVIDIA"
+  },
+  {
+   "exeName": "nvidia app.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "NVIDIA app",
+   "publisher": "NVIDIA"
+  },
+  {
+   "exeName": "amdrsserv.exe",
+   "category": "driver",
+   "safetyClass": "essential",
+   "description": "AMD Radeon Software service",
+   "publisher": "Advanced Micro Devices"
+  },
+  {
+   "exeName": "obs64.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "OBS Studio",
+   "recommendation": "Do not close while recording/streaming"
+  },
+  {
+   "exeName": "vlc.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "VLC media player",
+   "publisher": "VideoLAN"
+  },
+  {
+   "exeName": "anydesk.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "AnyDesk remote desktop",
+   "publisher": "AnyDesk",
+   "recommendation": "Closing ends remote sessions"
+  },
+  {
+   "exeName": "teamviewer.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "TeamViewer",
+   "publisher": "TeamViewer",
+   "recommendation": "Closing ends remote sessions"
+  },
+  {
+   "exeName": "winword.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Word",
+   "publisher": "Microsoft",
+   "recommendation": "Save your work before closing"
+  },
+  {
+   "exeName": "excel.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Excel",
+   "publisher": "Microsoft",
+   "recommendation": "Save your work before closing"
+  },
+  {
+   "exeName": "powerpnt.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft PowerPoint",
+   "publisher": "Microsoft",
+   "recommendation": "Save your work before closing"
+  },
+  {
+   "exeName": "outlook.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Microsoft Outlook",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "olk.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Outlook (new)",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "notepad++.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "Notepad++",
+   "recommendation": "Save your work before closing"
+  },
+  {
+   "exeName": "7zfm.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "7-Zip File Manager"
+  },
+  {
+   "exeName": "winrar.exe",
+   "category": "user",
+   "safetyClass": "optional",
+   "description": "WinRAR"
+  },
+  {
+   "exeName": "everything.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Everything search"
+  },
+  {
+   "exeName": "powertoys.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Microsoft PowerToys",
+   "publisher": "Microsoft"
+  },
+  {
+   "exeName": "sharex.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "ShareX"
+  },
+  {
+   "exeName": "greenshot.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Greenshot"
+  },
+  {
+   "exeName": "rainmeter.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Rainmeter"
+  },
+  {
+   "exeName": "wallpaper32.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Wallpaper Engine",
+   "recommendation": "Animated wallpaper uses GPU/CPU continuously"
+  },
+  {
+   "exeName": "wallpaper64.exe",
+   "category": "background",
+   "safetyClass": "optional",
+   "description": "Wallpaper Engine",
+   "recommendation": "Animated wallpaper uses GPU/CPU continuously"
+  },
+  {
+   "exeName": "msteamsupdate.exe",
+   "category": "updater",
+   "safetyClass": "optional",
+   "description": "Teams updater",
+   "publisher": "Microsoft"
+  }
+ ]
+}

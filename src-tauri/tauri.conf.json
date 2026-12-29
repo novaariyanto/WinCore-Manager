@@ -1,0 +1,97 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "WinCore Manager",
+  "mainBinaryName": "WinCoreManager",
+  "version": "1.1.0",
+  "identifier": "id.co.altechsistem.wincoremanager",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "WinCore Manager",
+        "width": 1360,
+        "height": 860,
+        "minWidth": 980,
+        "minHeight": 640,
+        "center": true,
+        "resizable": true,
+        "visible": false,
+        "decorations": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "script-src": "'self'",
+        "style-src": "'self' 'unsafe-inline'",
+        "img-src": "'self' data: asset:",
+        "font-src": "'self' data:",
+        "connect-src": "ipc: http://ipc.localhost",
+        "object-src": "'none'",
+        "base-uri": "'none'",
+        "frame-ancestors": "'none'",
+        "form-action": "'none'"
+      },
+      "freezePrototype": false,
+      "capabilities": [
+        "main-capability"
+      ]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "msi"
+    ],
+    "publisher": "PT Altech Sistem Indonesia",
+    "copyright": "Copyright (c) 2026 PT Altech Sistem Indonesia",
+    "category": "Utility",
+    "shortDescription": "Windows System Optimizer and Process Manager",
+    "longDescription": "WinCore Manager is a safe Windows system optimizer, background process controller, process manager, service manager and performance monitor.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "resources/knowledge_base.json": "resources/knowledge_base.json"
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "allowDowngrades": false,
+      "nsis": {
+        "installMode": "both",
+        "displayLanguageSelector": true,
+        "languages": [
+          "English",
+          "Indonesian"
+        ],
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "../installer/nsis-hooks.nsh",
+        "customLanguageFiles": {
+          "Indonesian": "../installer/Indonesian.nsh"
+        }
+      },
+      "wix": {
+        "language": [
+          "en-US"
+        ],
+        "upgradeCode": "6f1c9a52-3d8e-4b7a-9f21-0c5e7a3b9d14"
+      }
+    }
+  },
+  "plugins": {}
+}
