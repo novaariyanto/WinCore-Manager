@@ -9,3 +9,4 @@ src-tauri/gen/
 *.key
 *.pfx
 .DS_Store
+.github/workflows/
