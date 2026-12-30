@@ -1,0 +1,4 @@
+6c09b4e4664103908ece705097b2622f9ffcc2754f0246778b22dbbf2c4de1c8  WinCoreManager-1.1.0-Portable-x64.zip
+c0b8bc27d365788de71c3aa06d57111cceba4d9e9542e415d7849a1c0f3c52b3  WinCoreManager-1.1.0-Setup-x64.exe
+eb96829da708ec28cdc9c6e59eb30c6b0d37644fa6c835681baef67d4a16fed9  WinCoreManager-1.1.0-Source.zip
+0e79f05733537c0de2c98323d90490d9b97e05010e5d45c0294117215fd04aac  WinCoreManager-1.1.0-x64.msi
